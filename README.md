@@ -6,9 +6,9 @@ I am an Assistant Professor of Civil & Environmental Engineering at Louisiana St
 
 ## What I work on
 
-- **Indirect sensing:** measuring how structures respond with sensors carried by people, vehicles, and robots.
-- **Generative AI for structures:** creating and translating vibration data when measurements are scarce.
-- **3D modeling and immersive visualization:** exploring structural dynamics in realistic 3D models and virtual reality.
+- Indirect sensing
+- Generative AI for structures
+- 3D modeling and immersive visualization
 
 ## Where to find the code
 
